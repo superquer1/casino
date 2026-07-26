@@ -19,6 +19,16 @@ python3 casino.py
 
 Nincs telepítendő függőség. Python 3.6+ szükséges.
 
+## Tesztek
+
+A játék logikáját (blackjack lapérték, rulett szín/nulla szabály, pakli,
+nyerőgép tárcsák) egy `unittest`-alapú tesztkészlet fedi le – szintén külső
+függőség nélkül:
+
+```bash
+python3 -m unittest -v
+```
+
 ## Hogyan működik
 
 - A játékot **1000 zsetonnal** kezded.
